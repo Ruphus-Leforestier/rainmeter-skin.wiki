@@ -77,7 +77,7 @@ The following window will appear.
 
 <br>
 
-In the section 'general properties' of the tab 'General', check the options "Start with windows" and "start minimized". And confirm your change by clicking on OK. So MSIAfterburner will automatically starts with Windows and be kept hidden in the Windows notification area (see image below).
+In the section _'general properties'_ of the tab _'General'_, check the options _"Start with windows"_ and _"start minimized"_. And confirm your change by clicking on __*OK*__. So _MSIAfterburner_ will automatically starts with Windows and be kept hidden in the Windows notification area (see image below).
 
 <br>
 <img src="imgs/msiafterburner-08.png">
